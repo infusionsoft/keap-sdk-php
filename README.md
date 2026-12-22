@@ -2,7 +2,7 @@
 
 Keap Public API Documentation
 
-For more information, please visit [https://developer.keap.com/get-support](https://developer.keap.com/get-support).
+For more information, please visit [https://developer.keap.com/docs/resources/support]([https://developer.keap.com/get-support](https://developer.keap.com/docs/resources/support)).
 
 ## Installation & Usage
 
